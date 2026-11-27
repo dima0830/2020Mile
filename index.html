@@ -109,6 +109,19 @@
   .brindis .frase em { font-style: normal; font-weight: 700; color: var(--oro-rosa-oscuro); }
   .adultos { display: inline-block; margin-top: 18px; padding: 7px 16px; border-radius: 999px; border: 1px solid var(--rosa); font: 500 .72rem var(--texto); letter-spacing: .22em; text-transform: uppercase; color: var(--oro-rosa-oscuro); }
 
+
+  /* ================= LLUVIA DE SOBRES ================= */
+  .sobres { position: relative; overflow: hidden; padding-top: 46px; padding-bottom: 50px; }
+  .sobres .lluvia { position: relative; height: 92px; margin: 0 auto 6px; max-width: 240px; }
+  .sobres .lluvia svg { position: absolute; width: 46px; height: auto; color: var(--oro-rosa-oscuro); animation: caer 3.6s ease-in-out infinite; }
+  .sobres .lluvia svg:nth-child(1) { left: 12%; top: 4px; rotate: -12deg; animation-delay: -.6s; width: 38px; opacity: .7; }
+  .sobres .lluvia svg:nth-child(2) { left: 40%; top: 22px; width: 58px; }
+  .sobres .lluvia svg:nth-child(3) { left: 72%; top: 0; rotate: 14deg; animation-delay: -1.8s; width: 40px; opacity: .8; }
+  @keyframes caer { 0%, 100% { translate: 0 -4px; } 50% { translate: 0 8px; } }
+  .sobres .texto-sobres { margin-top: 10px; font: italic 500 1.35rem/1.45 var(--serif); color: var(--tinta); text-wrap: balance; }
+  .sobres .texto-sobres strong { font-style: normal; font-weight: 700; color: var(--oro-rosa-oscuro); }
+  @media (prefers-reduced-motion: reduce) { .sobres .lluvia svg { animation: none; } }
+
   /* ================= FOTOS DE SUS CUMPLEAÑOS (línea del tiempo) ================= */
   .recuerdos { padding-top: 40px; }
   .tiempo { position: relative; margin-top: 30px; display: grid; gap: 34px; }
@@ -229,6 +242,13 @@
     <span class="copas revelar" aria-hidden="true">🍻</span>
     <p class="frase revelar">Ajusta tu tiempo para tomar <em>unas cervecitas</em> con la cumpleañera.</p>
     <p class="adultos revelar">Evento solo para adultos</p>
+  </section>
+
+
+  <section class="sobres" id="sobres">
+    <p class="titulo revelar">Lluvia de sobres</p>
+    <div class="lluvia revelar" aria-hidden="true"><svg viewBox="0 0 48 34" aria-hidden="true"><rect x="2" y="2" width="44" height="30" rx="4" fill="#fff" stroke="currentColor" stroke-width="2.2"/><path d="M3 4l21 15L45 4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="24" cy="19" r="3.4" fill="currentColor"/></svg><svg viewBox="0 0 48 34" aria-hidden="true"><rect x="2" y="2" width="44" height="30" rx="4" fill="#fff" stroke="currentColor" stroke-width="2.2"/><path d="M3 4l21 15L45 4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="24" cy="19" r="3.4" fill="currentColor"/></svg><svg viewBox="0 0 48 34" aria-hidden="true"><rect x="2" y="2" width="44" height="30" rx="4" fill="#fff" stroke="currentColor" stroke-width="2.2"/><path d="M3 4l21 15L45 4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="24" cy="19" r="3.4" fill="currentColor"/></svg></div>
+    <p class="texto-sobres revelar">Tu compañía es el mejor regalo. Si quieres tener un detalle con Mile, habrá <strong>lluvia de sobres</strong>.</p>
   </section>
 
   <section class="recuerdos" id="recuerdos" hidden>
